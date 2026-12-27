@@ -18,6 +18,10 @@ Abre http://localhost:8000.
 2. Elige la clase según la tecnología principal: `nest`, `aws`, `express`, `movil` o `java`. Esa clase define el color y la trama.
 3. Para una tecnología nueva, agrega en `estilos.css` una clase con `--color`, `--paso` y `--trama`, y súmala a la leyenda de las dos páginas.
 
+## Cambiar los estilos
+
+Si editas `estilos.css`, sube el número de `estilos.css?v=2` en `index.html` y en `en/index.html`. Así los navegadores no mezclan la página nueva con estilos guardados.
+
 ## Estructura
 
 ```
