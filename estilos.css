@@ -140,12 +140,17 @@ a:hover {
   background: #d5ddf0;
 }
 
-/* Al presionar se ve igual que el idioma activo */
+/* Al presionar, el color pasa de inmediato de un idioma al otro */
 .idioma a:active,
 .idioma a[aria-current],
 .idioma a[aria-current]:hover {
   background: var(--azurita);
   color: #fff;
+}
+
+.idioma:has(a:not([aria-current]):active) a[aria-current] {
+  background: #fff;
+  color: var(--azurita);
 }
 
 /* El recuadro de foco va por dentro para que el botón vecino no lo corte */

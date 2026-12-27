@@ -20,7 +20,7 @@ Abre http://localhost:8000.
 
 ## Cambiar los estilos
 
-Si editas `estilos.css`, sube el número de `estilos.css?v=2` en `index.html` y en `en/index.html`. Así los navegadores no mezclan la página nueva con estilos guardados.
+Si editas `estilos.css`, sube el número de `estilos.css?v=3` en `index.html` y en `en/index.html`. Así los navegadores no mezclan la página nueva con estilos guardados.
 
 ## Estructura
 
