@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>José Estay, junior backend developer</title>
+    <meta name="description" content="APIs with Node.js, NestJS and PostgreSQL. Based in Alto Hospicio, Chile, working remotely in Spanish or English.">
+    <link rel="canonical" href="https://joseestay.github.io/en/">
+    <link rel="alternate" hreflang="es" href="https://joseestay.github.io/">
+    <link rel="alternate" hreflang="en" href="https://joseestay.github.io/en/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://joseestay.github.io/en/">
+    <meta property="og:title" content="José Estay, junior backend developer">
+    <meta property="og:description" content="APIs with Node.js, NestJS and PostgreSQL. Based in Alto Hospicio, Chile, working remotely in Spanish or English.">
+    <meta property="og:image" content="https://joseestay.github.io/img/compartir-en.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../img/icono.svg" type="image/svg+xml">
+    <link rel="preload" href="../fuentes/sanchez.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../estilos.css">
+  </head>
+  <body>
+    <a class="saltar" href="#proyectos">Skip to projects</a>
+
+    <header class="marco">
+      <p class="idioma"><a href="../" lang="es" hreflang="es">Leer en español</a></p>
+      <div class="portada">
+        <div>
+          <h1>José Estay</h1>
+          <p class="resumen">Junior backend developer. I build APIs with Node.js, NestJS and PostgreSQL, and the apps that use them.</p>
+          <p class="busco">I live in Alto Hospicio, Chile, and I’m looking for remote work in Spanish or English.</p>
+          <p class="acciones">
+            <a class="boton" href="mailto:estayjose3@gmail.com">Email me</a>
+            <a href="https://github.com/JoseEstay">GitHub</a>
+            <a href="https://www.linkedin.com/in/jose-estay/">LinkedIn</a>
+          </p>
+        </div>
+        <figure class="captura">
+          <a href="https://senal-reto-4.amplify.app/"><img src="../img/senal.webp" width="1280" height="800" alt="Screenshot of the game SEÑAL: a white-eyed creature at the end of a dark tunnel, with a Spanish subtitle that means “I also know where the thing you’re looking for is”."></a>
+          <figcaption>SEÑAL, my browser horror game. The voice that guides you also lies to you. <a href="https://senal-reto-4.amplify.app/">Play SEÑAL</a> (in Spanish)</figcaption>
+        </figure>
+      </div>
+    </header>
+
+    <main class="sondaje" id="proyectos">
+      <div class="marco">
+        <div class="sondaje-titulo">
+          <div>
+            <h2>What I’ve built</h2>
+            <p>I studied mining before I learned to code, so my projects are laid out like a drill core: the newest at the top, older as you go down. The pattern of each layer shows what it’s made with.</p>
+            <ul class="leyenda">
+              <li class="nest">NestJS</li>
+              <li class="aws">AWS</li>
+              <li class="express">Express</li>
+              <li class="movil">React Native</li>
+              <li class="java">Java</li>
+              <li class="base">Before coding</li>
+            </ul>
+          </div>
+        </div>
+        <ol class="capas">
+          <li class="capa nest">
+            <time datetime="2026-12">Dec 2026</time>
+            <article class="contenido">
+              <h3>Arena Go</h3>
+              <p>An API for running League of Legends and Valorant tournaments, with sign-ups, payment receipts, and single or double elimination brackets.</p>
+              <p>It’s a work in progress. Login with roles, the data model with its migrations, and continuous integration are in place. I’m now working on the tournament endpoints.</p>
+              <p class="hecho-con">Made with TypeScript, NestJS, Prisma and Cloudflare Workers, starting from a template of mine that is also public.</p>
+              <p class="enlaces">
+                <a href="https://github.com/JoseEstay/arena-go-1">Arena Go code</a>
+                <a href="https://github.com/JoseEstay/nestjs-workers-d1-template">Template code</a>
+              </p>
+            </article>
+          </li>
+          <li class="capa aws">
+            <time datetime="2026-12">Dec 2026</time>
+            <article class="contenido">
+              <h3>SEÑAL</h3>
+              <p>A first-person horror game that runs in the browser. A copilot talks to you over the radio, knows the real map, and lies more the further you get. I made it for Código Facilito’s “AWS desde Cero” hackathon.</p>
+              <p>The copilot runs on a Lambda function and speaks through Amazon Polly. The leaderboard and the notes players leave behind are stored in DynamoDB. If AWS doesn’t respond, a local copilot takes over and the game goes on.</p>
+              <p class="hecho-con">Made with JavaScript, Three.js, AWS Lambda, API Gateway, DynamoDB, Polly and Amplify.</p>
+              <p class="enlaces">
+                <a href="https://senal-reto-4.amplify.app/">Play SEÑAL</a>
+                <a href="https://github.com/JoseEstay/senal">SEÑAL code</a>
+              </p>
+            </article>
+          </li>
+          <li class="capa express">
+            <time datetime="2026-12">Dec 2026</time>
+            <article class="contenido">
+              <h3>BodegaYa</h3>
+              <p>Inventory and marketplace for neighborhood grocery stores, with orders over WhatsApp. It’s a bootcamp final project built by three people.</p>
+              <p>On the backend, I reorganized the API code and took care of JWT authentication.</p>
+              <p class="hecho-con">Made with Node.js, Express, PostgreSQL and React.</p>
+              <p class="enlaces">
+                <a href="https://github.com/tkonigdeveloper/bodega_YA">BodegaYa code</a>
+              </p>
+            </article>
+          </li>
+          <li class="capa movil">
+            <time datetime="2026-11">Nov 2026</time>
+            <article class="contenido">
+              <div class="con-pantallas">
+                <div>
+                  <h3>Team Picker</h3>
+                  <p>An Android app that draws random football teams, keeps score in 1-on-1 matches, and runs tournaments for 4 to 32 players.</p>
+                  <p>It has more than 600 teams from over 40 leagues, comes in five languages, and reads from an API of my own. Coming soon to Google Play.</p>
+                  <p class="hecho-con">Made with TypeScript, React Native, Expo and Cloudflare Workers. The code is private.</p>
+                </div>
+                <div class="pantallas">
+                  <img src="../img/team-picker-duelo.webp" width="640" height="1120" loading="lazy" alt="Team Picker screen with the score of a match between Vale and Nico.">
+                  <img src="../img/team-picker-torneo.webp" width="640" height="1120" loading="lazy" alt="Team Picker screen with the quarterfinals of a tournament.">
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="capa express">
+            <time datetime="2026-09">Sep 2026</time>
+            <article class="contenido">
+              <h3>Pixel Backend</h3>
+              <p>A REST API to manage a store’s products and categories. It validates every request, stores hashed passwords, and keeps the session in a cookie that JavaScript can’t read.</p>
+              <p>Authentication is still in development.</p>
+              <p class="hecho-con">Made with Node.js, Express, PostgreSQL and Zod.</p>
+              <p class="enlaces">
+                <a href="https://github.com/JoseEstay/Pixel_backend">Pixel Backend code</a>
+              </p>
+            </article>
+          </li>
+          <li class="capa java">
+            <time datetime="2026-07">Jul 2026</time>
+            <article class="contenido">
+              <h3>Visium</h3>
+              <p>A system for optical shops with several branches, built by a team. It handles patients, appointments and prescriptions.</p>
+              <p>On the backend, I built the PDF eyeglass prescription and the email that sends it. On the frontend, I worked on the patient screens.</p>
+              <p class="hecho-con">Made with Java, Spring Boot, PostgreSQL and React.</p>
+              <p class="enlaces">
+                <a href="https://github.com/JoseEstay/visium-backend">Backend code</a>
+                <a href="https://github.com/JoseEstay/visium-react">Frontend code</a>
+              </p>
+            </article>
+          </li>
+          <li class="capa base">
+            <span class="periodo">2020 to 2025</span>
+            <article class="contenido">
+              <h3>Before coding</h3>
+              <dl class="antes">
+                <div>
+                  <dt>Testing and quality control, 2024 to 2025</dt>
+                  <dd>Testing assistant at Liemun (Applus+), on the Nueva Centinela mining project.</dd>
+                </div>
+                <div>
+                  <dt>English and Spanish translation, 2022 to 2024</dt>
+                  <dd>Higher technical degree, Universidad Arturo Prat.</dd>
+                </div>
+                <div>
+                  <dt>Mining operations, 2020 to 2021</dt>
+                  <dd>Secondary technical degree.</dd>
+                </div>
+              </dl>
+              <p>After that I trained in full stack web development with Desafío Latam and Generation.</p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </main>
+
+    <footer class="contacto">
+      <div class="marco">
+        <h2>Let’s talk</h2>
+        <p>If you’re looking for a junior backend developer to work remotely, write to me. I reply in Spanish or English.</p>
+        <a class="correo" href="mailto:estayjose3@gmail.com">estayjose3@gmail.com</a>
+        <p class="acciones">
+          <a href="https://github.com/JoseEstay">GitHub</a>
+          <a href="https://www.linkedin.com/in/jose-estay/">LinkedIn</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
