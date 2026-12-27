@@ -115,8 +115,33 @@ a:hover {
 /* Superficie: presentación */
 
 .idioma {
+  display: flex;
+  justify-content: flex-end;
   padding-top: 1.25rem;
-  text-align: right;
+}
+
+.idioma a {
+  min-width: 6.5rem;
+  padding: 0.55rem 1.1rem;
+  border: 2px solid var(--azurita);
+  background: #fff;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+
+.idioma a + a {
+  border-left: 0;
+}
+
+.idioma a:hover {
+  background: #d5ddf0;
+}
+
+.idioma a[aria-current],
+.idioma a[aria-current]:hover {
+  background: var(--azurita);
+  color: #fff;
 }
 
 .portada {
